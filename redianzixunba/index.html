@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>热点资汛_实时热点速递_今日热门资讯聚合</title>
+<meta name="description" content="热点资汛提供实时热点速递与今日热门资讯聚合，覆盖社会民生、科技消费、财经市场、文娱体育，每日精选热点榜单与深度解读。">
+<meta name="keywords" content="热点资汛,实时热点速递,今日热门资讯聚合,热点排行榜,资讯速览">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.redianzixun.example/">
+<meta property="og:title" content="热点资汛_实时热点速递_今日热门资讯聚合">
+<meta property="og:description" content="热点资汛提供实时热点速递与今日热门资讯聚合，每日精选热点榜单与深度解读。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "热点资汛",
+  "url": "https://www.redianzixun.example/",
+  "description": "热点资汛是面向中文读者的热点资讯聚合页，提供实时热点速递、今日热门资讯聚合与热点排行榜。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "热点资汛编辑部"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#15328c;
+  --brand-soft:#e9efff;
+  --accent:#ff7a45;
+  --ink:#14192b;
+  --ink-2:#3a4260;
+  --ink-3:#6b7590;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,216,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,0.55vw + 13.4px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:.2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ===== 顶栏 ===== */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#3f74f2);
+  color:#fff;
+  position:sticky;top:0;z-index:50;
+  box-shadow:0 6px 24px rgba(21,50,140,.28);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.28rem;font-weight:900;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(140deg,#fff,#cfe0ff);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.nav a{
+  padding:.42rem .7rem;border-radius:9px;font-size:.94rem;color:#e4ebff;
+  transition:background .22s,color .22s,transform .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-1px)}
+.nav a.active{background:#fff;color:var(--brand-deep);font-weight:700}
+.menu-btn{
+  display:none;margin-left:auto;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  color:#fff;font-size:.95rem;padding:.45rem .85rem;border-radius:10px;cursor:pointer;
+}
+.menu-btn:active{transform:scale(.97)}
+
+/* ===== 搜索条 ===== */
+.subbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:56px;z-index:40}
+.subbar-inner{display:flex;align-items:center;gap:.8rem;padding:.65rem 0;flex-wrap:wrap}
+.search-form{display:flex;flex:1 1 260px;gap:.5rem}
+.search-form input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;background:#fbfcff;color:var(--ink);font-family:inherit;
+}
+.search-form input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.btn{
+  border:0;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:700;
+  padding:.55rem 1.05rem;border-radius:10px;transition:transform .18s,box-shadow .22s,background .22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:0 8px 20px rgba(31,79,216,.28);transform:translateY(-1px)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep);border:1px solid #cfdcff}
+.btn-ghost:hover{background:#dde7ff}
+.ticker{display:flex;gap:.5rem;align-items:center;font-size:.86rem;color:var(--ink-3);min-width:0}
+.ticker strong{color:var(--accent);white-space:nowrap}
+.ticker-track{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1}
+.search-hint{font-size:.82rem;color:var(--ink-3);flex:1 1 100%}
+.search-hint.found{color:var(--ok)}
+
+/* ===== 首屏 ===== */
+.hero{padding:3rem 0 2.2rem;background:radial-gradient(1000px 400px at 12% -10%,#dbe5ff 0%,transparent 60%),radial-gradient(800px 320px at 95% 0%,#ffe9df 0%,transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;border:1px solid #cfdcff;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.78)}}
+.hero h1{font-size:clamp(1.9rem,3.4vw,2.85rem);margin:1rem 0 .9rem;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);max-width:34em}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:0 4px 14px rgba(31,79,216,.06)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+.hero-card{
+  background:#fff;border-radius:20px;padding:1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1deg);transition:transform .35s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{padding:.75rem .35rem .2rem;font-size:.9rem;color:var(--ink-2)}
+.hero-card figcaption b{color:var(--brand-deep);display:block;margin-bottom:.2rem;font-size:.98rem}
+
+/* ===== 通用区块 ===== */
+section{padding:2.6rem 0}
+.sec-head{display:flex;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.sec-head h2{font-size:clamp(1.3rem,2.2vw,1.72rem)}
+.sec-head span{color:var(--ink-3);font-size:.9rem;padding-bottom:.2rem}
+.lead{color:var(--ink-2);max-width:60em}
+
+/* 热点榜单 */
+.rank-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:flex;gap:.9rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.rank-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c3d2ff}
+.rank-no{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;
+  font-weight:900;font-size:.95rem;background:var(--brand-soft);color:var(--brand-deep);
+}
+.rank-item:nth-child(1) .rank-no{background:#ffe2d6;color:#b23c0c}
+.rank-item:nth-child(2) .rank-no{background:#e3ecff;color:#1c3fa8}
+.rank-item:nth-child(3) .rank-no{background:#e6f6ee;color:#157a53}
+.rank-body h3{font-size:1rem;margin-bottom:.28rem}
+.rank-body p{font-size:.9rem;color:var(--ink-2)}
+.rank-meta{font-size:.78rem;color:var(--ink-3);margin-top:.45rem;display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* 快讯流 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,79,216,.16);border-color:#c3d2ff}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,25,43,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.9rem;color:var(--ink-2)}
+.card-foot{
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap;
+}
+.chip{
+  background:#f2f5ff;border:1px solid #dbe4ff;color:var(--brand-deep);border-radius:999px;
+  padding:.16rem .6rem;font-size:.76rem;font-weight:700;font-family:inherit;
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .62rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f7f9ff}
+.act.on.like{background:#fff1ea;border-color:#ffc6ac;color:#c0440d}
+.act.on.save{background:#eef3ff;border-color:#c0d2ff;color:var(--brand-deep)}
+.act.on{font-weight:700}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:.22s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,79,216,.26)}
+
+/* 专题解析 */
+.analysis{background:linear-gradient(180deg,#fff,#f7f9ff)}
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:start}
+.article-block{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem;
+  box-shadow:0 6px 18px rgba(31,79,216,.05);
+}
+.article-block h2{margin-bottom:.9rem}
+.article-block h3{margin:1.35rem 0 .55rem;font-size:1.06rem;color:var(--brand-deep)}
+.article-block p{color:var(--ink-2);margin-bottom:.6rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fff8f4;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;
+  color:var(--ink-2);font-size:.94rem;margin:1rem 0;
+}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;box-shadow:0 6px 18px rgba(31,79,216,.05)}
+.side-card + .side-card{margin-top:1.1rem}
+.side-card h3{font-size:1rem;margin-bottom:.7rem;color:var(--brand-deep)}
+.side-list li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);display:flex;gap:.6rem}
+.side-list li:last-child{border-bottom:0}
+.side-list b{color:var(--accent);font-size:.8rem;flex:0 0 1.5em}
+.progress-row{display:flex;justify-content:space-between;font-size:.86rem;color:var(--ink-2);margin-bottom:.3rem}
+.bar{height:8px;background:#eef2fb;border-radius:999px;overflow:hidden;margin-bottom:.85rem}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),#6f96ff)}
+
+/* 数据表格 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 18px rgba(31,79,216,.05)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f4f7ff;color:var(--brand-deep);font-weight:800;font-size:.88rem;white-space:nowrap}
+tbody tr:hover{background:#fafbff}
+td.num{font-variant-numeric:tabular-nums;color:var(--brand-deep);font-weight:700}
+.up{color:#c0392b}.down{color:#1f8a5f}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .22s,box-shadow .22s}
+.faq-item.open{border-color:#c3d2ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;gap:.8rem;align-items:center;
+}
+.faq-q .ic{
+  margin-left:auto;width:24px;height:24px;flex:0 0 24px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .25s;
+}
+.faq-item.open .ic{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  border-radius:22px;color:#fff;padding:2.2rem 1.8rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:1.8rem;align-items:center;box-shadow:0 18px 40px rgba(21,50,140,.28);
+}
+.subscribe h2{font-size:clamp(1.3rem,2.1vw,1.7rem);margin-bottom:.6rem}
+.subscribe p{color:#d8e2ff;font-size:.94rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#c6d4ff}
+.sub-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.sub-form .btn{background:#fff;color:var(--brand-deep)}
+.sub-form .btn:hover{background:#e6edff}
+.sub-msg{font-size:.84rem;color:#ffe2c9;margin-top:.5rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#121830;color:#aeb8d4;padding:2.6rem 0 1.4rem;margin-top:2.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.75rem}
+.foot-grid li{font-size:.88rem;padding:.24rem 0}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-brand{font-size:1.15rem;font-weight:900;color:#fff;margin-bottom:.6rem;display:flex;align-items:center;gap:.55rem}
+.foot-brand span{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,#fff,#cfe0ff);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem}
+.foot-note{font-size:.85rem;line-height:1.8}
+.copy{border-top:1px solid #242c4d;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动控件 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:60;
+  box-shadow:0 10px 24px rgba(31,79,216,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#14192b;color:#fff;
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:80;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(20,25,43,.55);display:none;place-items:center;z-index:90;padding:1.2rem}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .26s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{font-size:1.08rem;margin-bottom:.6rem;color:var(--brand-deep)}
+.modal-box p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.empty{text-align:center;padding:2.2rem 1rem;color:var(--ink-3);font-size:.94rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{transform:none;max-width:520px}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subbar{top:0;position:static}
+}
+@media (max-width:768px){
+  .wrap{width:92vw}
+  .topbar-inner{padding:.6rem 0}
+  .menu-btn{display:block}
+  .nav{
+    width:100%;margin-left:0;flex-direction:column;gap:.15rem;padding:0;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav.open{max-height:420px;padding-top:.5rem}
+  .nav a{width:100%;padding:.6rem .8rem;background:rgba(255,255,255,.09)}
+  .nav a.active{background:#fff}
+  .rank-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .hero{padding:2rem 0 1.6rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:1.9rem 0}
+  .article-block{padding:1.1rem}
+  .subscribe{padding:1.6rem 1.2rem;border-radius:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .ticker{display:none}
+}
+@media (max-width:480px){
+  .logo{font-size:1.08rem}
+  .hero-stats{grid-template-columns:1fr}
+  .btn{padding:.5rem .85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="热点资汛 首页">
+      <span class="logo-mark" aria-hidden="true">资</span>热点资汛
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 导航</button>
+    <nav class="nav" id="nav" aria-label="主要导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#rank">热点榜</a>
+      <a href="#feed">快讯流</a>
+      <a href="#analysis">专题解析</a>
+      <a href="#data">数据看板</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<div class="subbar">
+  <div class="wrap subbar-inner">
+    <form class="search-form" id="searchForm" role="search" aria-label="站内资讯搜索">
+      <input type="search" id="searchInput" placeholder="搜索热点资汛关键词，如：卫星发射、新能源、年终榜单" aria-label="搜索热点资汛关键词">
+      <button class="btn btn-primary" type="submit">搜索</button>
+      <button class="btn btn-ghost" type="button" id="resetBtn">重置</button>
+    </form>
+    <div class="ticker" aria-hidden="true">
+      <strong>即时速递</strong>
+      <span class="ticker-track">热点资汛编辑部 12 月 3 日早间更新 · 今日热门资讯聚合正在进行</span>
+    </div>
+    <p class="search-hint" id="searchHint">输入关键词即可过滤下方的热点资讯卡片与榜单条目。</p>
+  </div>
+</div>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>12 月 3 日 实时热点速递</span>
+        <h1>热点资汛：把<em>今日热门资讯</em>聚合成为一份清醒的每日速览</h1>
+        <p>热点资汛以时间线的方式整理正在发生的事，用榜单呈现关注度排序，用短评说清来龙去脉。我们希望读者不必在十几个入口之间跳转，就能在一页之内完成从"看到"到"看懂"的转变。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>268</b><span>今日收录条目</span></div>
+          <div class="stat"><b>14</b><span>覆盖资讯领域</span></div>
+          <div class="stat"><b>11 分钟</b><span>通读全页用时</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/redian-hero-12/900/560" alt="热点资汛编辑部整理今日热门资讯的热点速递工作台场景" loading="eager" width="900" height="560">
+        <figcaption>
+          <b>热点速递进行中</b>
+          编辑团队按"事实核验—热度排序—影响评估"三步处理每一条资讯。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 热点排行榜 -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>今日热点排行榜</h2>
+        <span>按关注度、传播速度与持续时长综合排序</span>
+      </div>
+      <p class="lead">热点资汛的热点排行榜并不是简单的浏览量排名。一条资讯能否进入前六，取决于它在新媒体端的扩散速度、在决策人群中的讨论密度，以及它对后续事件的连带影响。下方条目会随搜索条件实时变化。</p>
+      <div class="rank-grid" id="rankGrid" style="margin-top:1.4rem">
+        <article class="rank-item" data-keyword="卫星 航天 发射">
+          <div class="rank-no">1</div>
+          <div class="rank-body">
+            <h3>低轨通信卫星组网完成第 12 次批量发射</h3>
+            <p>本次发射后，区域覆盖进入连续服务阶段，地面终端补贴方案同步公布，产业链上游元器件订单排期已延至明年二季度。</p>
+            <div class="rank-meta"><span>航天科技</span><span>热度 98.6</span><span>持续 26 小时</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-keyword="新能源 储能 电网">
+          <div class="rank-no">2</div>
+          <div class="rank-body">
+            <h3>分布式储能接入新规进入征求意见阶段</h3>
+            <p>新规明确了并网检测的时限要求，工商业侧储能项目的收益模型或将重新测算，多地已启动存量项目排查。</p>
+            <div class="rank-meta"><span>能源电力</span><span>热度 96.2</span><span>持续 19 小时</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-keyword="消费 年终 榜单">
+          <div class="rank-no">3</div>
+          <div class="rank-body">
+            <h3>年终消费榜单发布，小众品类增速领跑</h3>
+            <p>榜单显示，便携按摩、智能宠物用品、户外轻量化装备三类商品的复购率最高，价格带集中在三百至八百元区间。</p>
+            <div class="rank-meta"><span>生活方式</span><span>热度 93.7</span><span>持续 15 小时</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-keyword="财经 市场 指数">
+          <div class="rank-no">4</div>
+          <div class="rank-body">
+            <h3>年末市场流动性保持平稳，权重板块轮动加快</h3>
+            <p>机构调仓节奏明显加快，成交额连续三个交易日站上近期均值，防御性板块与成长性板块出现交替表现。</p>
+            <div class="rank-meta"><span>财经市场</span><span>热度 91.3</span><span>持续 12 小时</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-keyword="文娱 影视 票房">
+          <div class="rank-no">5</div>
+          <div class="rank-body">
+            <h3>年末档期票房预售开启，现实题材占比提升</h3>
+            <p>预售数据显示，中小成本现实题材影片的场均上座率高于预期，票务平台同步更新了观影补贴规则。</p>
+            <div class="rank-meta"><span>文娱影视</span><span>热度 88.9</span><span>持续 9 小时</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-keyword="体育 赛事 联赛">
+          <div class="rank-no">6</div>
+          <div class="rank-body">
+            <h3>冬训期将至，多支职业队公布体能测试方案</h3>
+            <p>新赛季体能标准提高，俱乐部在恢复设备和营养配比上加大投入，青训梯队的选拔名单同步公示。</p>
+            <div class="rank-meta"><span>体育赛事</span><span>热度 85.4</span><span>持续 7 小时</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="rankEmpty" hidden>没有找到与当前关键词匹配的热点榜条目，试试"航天""储能""票房"。</div>
+    </div>
+  </section>
+
+  <!-- 快讯流 -->
+  <section id="feed">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热点资汛快讯流</h2>
+        <span>今日热门资讯聚合 · 按发布时间倒序</span>
+      </div>
+      <p class="lead">快讯流是本站更新最频繁的板块。每条内容都标明了所属领域与发布时间，你可以筛选领域，也可以对感兴趣的条目点赞或收藏，状态会在本页保留。</p>
+
+      <div class="filters" role="tablist" aria-label="资讯领域筛选" style="margin-top:1.3rem">
+        <button class="filter-btn active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-cat="科技" role="tab" aria-selected="false">科技产业</button>
+        <button class="filter-btn" data-cat="财经" role="tab" aria-selected="false">财经市场</button>
+        <button class="filter-btn" data-cat="生活" role="tab" aria-selected="false">生活方式</button>
+        <button class="filter-btn" data-cat="文化" role="tab" aria-selected="false">文娱文化</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-cat="科技" data-keyword="卫星 航天 通信">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-1/800/450" alt="低轨通信卫星组网发射任务现场画面" loading="lazy" width="800" height="450">
+            <span class="card-tag">科技产业</span>
+          </div>
+          <div class="card-body">
+            <h3>低轨通信卫星进入连续服务阶段</h3>
+            <p>组网完成后，应急通信与偏远地区接入成为最先受益的场景。运营方表示，终端设备的功耗与天线体积仍是规模化推广的关键约束。</p>
+            <div class="card-foot">
+              <span class="chip">航天科技</span>
+              <button class="act like" data-count="128">♥ 点赞 <b>128</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="财经" data-keyword="储能 电网 新能源">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-2/800/450" alt="分布式储能电站并网设备与电网接入场景" loading="lazy" width="800" height="450">
+            <span class="card-tag">财经市场</span>
+          </div>
+          <div class="card-body">
+            <h3>储能并网新规如何改写回本周期</h3>
+            <p>对工商业用户而言，新规带来的最大变化是检测时限被明确化。业内测算，在峰谷价差维持当前水平的假设下，多数项目的投资回收期仍在四到六年。</p>
+            <div class="card-foot">
+              <span class="chip">能源电力</span>
+              <button class="act like" data-count="96">♥ 点赞 <b>96</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keyword="消费 年终 榜单">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-3/800/450" alt="年终消费榜单中的轻量化户外装备陈列" loading="lazy" width="800" height="450">
+            <span class="card-tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>年终消费榜单里的三个慢热品类</h3>
+            <p>与往年不同，今年的增速冠军并非流量爆款，而是复购稳定的日常型商品。它们单价不高、决策链路短，却在口碑传播中保持了长尾热度。</p>
+            <div class="card-foot">
+              <span class="chip">消费洞察</span>
+              <button class="act like" data-count="174">♥ 点赞 <b>174</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文化" data-keyword="文娱 影视 票房">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-4/800/450" alt="年末档期影院大厅与预售海报展示" loading="lazy" width="800" height="450">
+            <span class="card-tag">文娱文化</span>
+          </div>
+          <div class="card-body">
+            <h3>现实题材影片的预售表现值得关注</h3>
+            <p>预售阶段的口碑扩散速度，正在成为判断档期走势的重要先行指标。院线方面已将部分影厅排片动态调整，以适应非黄金时段的上座变化。</p>
+            <div class="card-foot">
+              <span class="chip">影视票房</span>
+              <button class="act like" data-count="63">♥ 点赞 <b>63</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科技" data-keyword="人工智能 芯片 算力">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-5/800/450" alt="算力中心服务器机柜与散热风道实景" loading="lazy" width="800" height="450">
+            <span class="card-tag">科技产业</span>
+          </div>
+          <div class="card-body">
+            <h3>算力调度平台的利用率正在成为新指标</h3>
+            <p>随着区域间算力互联逐步落地，行业关注的焦点从"有多少卡"转向"用了多少、用了多久"。调度效率与制冷能耗比被纳入更多采购评估表。</p>
+            <div class="card-foot">
+              <span class="chip">人工智能</span>
+              <button class="act like" data-count="141">♥ 点赞 <b>141</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="财经" data-keyword="财经 指数 市场">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/redian-card-6/800/450" alt="证券交易大厅内的行情屏幕与指数走势" loading="lazy" width="800" height="450">
+            <span class="card-tag">财经市场</span>
+          </div>
+          <div class="card-body">
+            <h3>年末市场轮动加快，仓位结构被反复打磨</h3>
+            <p>资金在防御与成长之间来回切换，板块持续性缩短。对普通投资者来说，观察成交结构比追逐日内涨跌更有参考价值，也更省精力。</p>
+            <div class="card-foot">
+              <span class="chip">财经市场</span>
+              <button class="act like" data-count="87">♥ 点赞 <b>87</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="newsEmpty" hidden>当前筛选条件下没有匹配的资讯，换一个关键词试试，例如"航天""消费""票房"。</div>
+    </div>
+  </section>
+
+  <!-- 专题解析 -->
+  <section id="analysis" class="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热点资汛专题解析</h2>
+        <span>把新闻背后的逻辑讲清楚</span>
+      </div>
+      <div class="two-col">
+        <article class="article-block">
+          <h2>为什么"热点资汛"要做速递之外的解析</h2>
+          <p>信息并不稀缺，稀缺的是判断。当同一条消息在几分钟内被反复转发，读者最先失去的往往不是注意力，而是上下文。热点资汛试图做一件笨拙但有用的事：把一条热点拆成"发生了什么、为什么重要、接下来看什么"三段，用尽量平实的语言写出来。</p>
+          <h3>一、从"热度值"看资讯的生命周期</h3>
+          <p>热点资汛后台对每条资讯设定了热度值，它由传播速度、讨论密度和持续时长三项合成。实践中最常见的曲线是：事件发生后两小时急速拉升，四到六小时进入平台期，此后若没有新的证据或后续进展，热度会在一天内回落到均值以下。理解这条曲线，读者就能判断自己是否需要立刻关注，还是等一等再看。</p>
+          <p>比较有代表性的是航天发射类资讯。这类事件在发射窗口前后形成第一波热度，而真正持久的第二波往往来自后续的应用场景讨论，例如终端普及、资费方案与产业链订单。热点资汛在编排时会主动把第二波内容留出位置，而不是把全部版面交给发射瞬间。</p>
+          <div class="quote">速递解决"我知道"，解析解决"我明白"。两者之间差的不是字数，而是愿意站远一点看问题的耐心。</div>
+          <h3>二、聚合不是搬运，而是一种编辑判断</h3>
+          <p>今日热门资讯聚合听起来像是机械动作，实际上包含大量取舍。同一件事往往有不同表述，有的强调数字，有的强调人物，有的强调影响。热点资汛的做法是先核对关键事实，再用中性表述改写标题，最后补一句"影响判断"，把读者应该关心的部分提前说透。</p>
+          <p>以能源领域为例，分布式储能的政策调整如果只转述条文，读者很难判断与自己有没有关系。热点资汛会额外说明：受益方是谁、成本由谁承担、哪些环节存在不确定性。这些信息都不复杂，但需要在编辑时多问一句。</p>
+          <h3>三、跨领域热点之间的隐秘联动</h3>
+          <p>很多看似无关的热点，实际共享同一条底层线索。消费榜单里高端制造的销量增长，可能与工业设计能力的提升直接相关；影视票房的预售结构，则往往反映着节前消费心理的变化。热点资汛在排行榜之外，会不定期做跨领域的关联梳理，帮助读者发现这种联动。</p>
+          <p>这种关联并不等于因果推断。我们更倾向于把它表述为"同时出现的信号"，并提醒读者：相关性值得注意，但要等更多证据再下结论。</p>
+          <h3>四、如何更高效地阅读热点资汛</h3>
+          <p>如果你只有五分钟，建议先看今日热点排行榜的前三条，再扫一遍快讯流的标题，判断哪些与你的工作或生活直接相关。如果你有十五分钟，可以进入专题解析部分，把感兴趣的领域通读一遍。若你希望长期跟踪，订阅板块会把每日精华整理成固定格式，减少你的筛选成本。</p>
+          <p>阅读习惯因人而异，但有一条经验值得分享：与其追逐每一条正在上升的曲线，不如固定关注三到五个领域的长期变化。慢下来，反而更容易看清方向。</p>
+        </article>
+
+        <aside>
+          <div class="side-card">
+            <h3>领域热度分布</h3>
+            <div class="progress-row"><span>科技产业</span><span>32%</span></div>
+            <div class="bar"><i style="width:32%"></i></div>
+            <div class="progress-row"><span>财经市场</span><span>26%</span></div>
+            <div class="bar"><i style="width:26%"></i></div>
+            <div class="progress-row"><span>生活方式</span><span>24%</span></div>
+            <div class="bar"><i style="width:24%"></i></div>
+            <div class="progress-row"><span>文娱文化</span><span>18%</span></div>
+            <div class="bar"><i style="width:18%"></i></div>
+            <p style="font-size:.82rem;color:var(--ink-3);margin-top:.4rem">数据为 12 月 3 日时段统计参考值。</p>
+          </div>
+          <div class="side-card">
+            <h3>今日编辑推荐</h3>
+            <ul class="side-list">
+              <li><b>01</b><span>分布式储能新规对工商业用户的四步影响推演</span></li>
+              <li><b>02</b><span>低轨通信服务开放后，偏远地区接入成本如何拆分</span></li>
+              <li><b>03</b><span>年终消费榜单里被忽略的售后环节比拼</span></li>
+              <li><b>04</b><span>算力调度平台利用率统计口径的两种写法</span></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>快速反馈</h3>
+            <p style="font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem">发现信息有误，或希望我们跟进某个热点？把线索提交给编辑团队。</p>
+            <button class="btn btn-primary" id="reportBtn" type="button" style="width:100%">提交线索或反馈</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据看板 -->
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热点资汛数据看板</h2>
+        <span>用数字观察资讯流动的节律</span>
+      </div>
+      <p class="lead" style="margin-bottom:1.3rem">数据看板把过去七天的资讯更新量、热点更替速度与读者平均停留时长汇总在一起，用于判断当前处于信息密集期还是相对平静期。下表为 12 月 3 日前的七日对照。</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">热点资汛七日资讯流量数据表</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">收录条目</th>
+              <th scope="col">上榜热点</th>
+              <th scope="col">平均停留</th>
+              <th scope="col">较前日变化</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>11 月 27 日</td><td class="num">231</td><td class="num">9</td><td>4 分 12 秒</td><td class="up">▲ 6.2%</td></tr>
+            <tr><td>11 月 28 日</td><td class="num">248</td><td class="num">11</td><td>4 分 38 秒</td><td class="up">▲ 7.4%</td></tr>
+            <tr><td>11 月 29 日</td><td class="num">214</td><td class="num">8</td><td>4 分 20 秒</td><td class="down">▼ 13.6%</td></tr>
+            <tr><td>11 月 30 日</td><td class="num">196</td><td class="num">7</td><td>4 分 05 秒</td><td class="down">▼ 8.4%</td></tr>
+            <tr><td>12 月 1 日</td><td class="num">242</td><td class="num">10</td><td>4 分 46 秒</td><td class="up">▲ 23.5%</td></tr>
+            <tr><td>12 月 2 日</td><td class="num">259</td><td class="num">12</td><td>4 分 51 秒</td><td class="up">▲ 7.0%</td></tr>
+            <tr><td>12 月 3 日</td><td class="num">268</td><td class="num">14</td><td>5 分 03 秒</td><td class="up">▲ 3.5%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead" style="margin-top:1.1rem">从数据可以看出，工作日前后的资讯密度差异明显：周中热点更替快但单条停留时间偏短，而周末前后虽然总量回落，个别深度解析的停留时长反而更高。热点资汛据此调整了排版节奏，在资讯密集日增加快讯权重，在平静日加强专题解析的篇幅。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于热点资汛的常见问题</h2>
+        <span>点击展开查看</span>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热点资汛的资讯从哪里来？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">信息来源包括公开的官方发布、机构通告、行业数据与主流媒体报道。编辑团队在收录时会做交叉核对，尽量避免单一来源造成的偏差；对于仍在变动中的事件，会在正文中标注信息节点，并在后续更新时补充说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热点排行榜的热度值是怎么计算的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">热度值由三项加权合成：传播速度、讨论密度与持续时长。传播速度反映扩散的快慢，讨论密度反映关注人群的广度，持续时长则决定一条资讯能否留在榜单上。三项权重会按领域特性微调，例如航天类事件的持续时长权重通常更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以只关注自己所在领域的热点吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。快讯流上方的领域筛选支持一键切换科技产业、财经市场、生活方式与文娱文化四大类，切换后页面会即时过滤内容。顶部的搜索框还支持自定义关键词过滤，比如输入"储能"或"票房"，即可只看相关条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会保留吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">点赞数与收藏状态会在本次浏览过程中保留，方便你标记已经读过的内容。由于当前页面属于前端演示版本，刷新页面后状态会恢复为初始值，正式版本将支持登录后跨设备同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向热点资汛提供线索？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">在专题解析板块右侧有一处快速反馈入口，点击后填写线索即可提交。我们会优先处理有明确时间、地点与来源的信息。涉及个人隐私与未公开商业信息的内容，请在提交前做好脱敏处理。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅热点资汛每日精华</h2>
+          <p>每天一封邮件的篇幅，整理当日最值得关注的五条热点与两段解析。不做推送轰炸，只在有内容的时候出现。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="填写常用邮箱" aria-label="订阅邮箱" required>
+            <button class="btn" type="submit">立即订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span aria-hidden="true">资</span>热点资汛</div>
+        <p class="foot-note">热点资汛是一个面向中文读者的热点资讯聚合页面，提供实时热点速递、今日热门资讯聚合与热点排行榜，帮助读者在有限时间内把握事件脉络。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#rank">今日热点排行榜</a></li>
+          <li><a href="#feed">热点资汛快讯流</a></li>
+          <li><a href="#analysis">专题解析</a></li>
+          <li><a href="#data">数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资讯领域</h4>
+        <ul>
+          <li><a href="#feed">科技产业热点</a></li>
+          <li><a href="#feed">财经市场热点</a></li>
+          <li><a href="#feed">生活方式热点</a></li>
+          <li><a href="#feed">文娱文化热点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">每日精华订阅</a></li>
+          <li><a href="#analysis">编辑说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 热点资汛编辑部 · 内容整理与页面展示</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">提交线索或反馈</h3>
+    <p>请简要说明你发现的信息偏差，或希望我们跟进的热点方向。提交后编辑团队会在工作时段内查看。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 导航';
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var resetBtn = document.getElementById('resetBtn');
+  var searchHint = document.getElementById('searchHint');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var rankItems = Array.prototype.slice.call(document.querySelectorAll('#rankGrid .rank-item'));
+  var newsEmpty = document.getElementById('newsEmpty');
+  var rankEmpty = document.getElementById('rankEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shownNews = 0, shownRank = 0;
+
+    newsCards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var kw = (card.dataset.keyword || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || kw.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shownNews++;
+    });
+
+    rankItems.forEach(function(item){
+      var kw = (item.dataset.keyword || '') + ' ' + item.textContent.toLowerCase();
+      var show = !q || kw.indexOf(q) > -1;
+      item.style.display = show ? '' : 'none';
+      if(show) shownRank++;
+    });
+
+    newsEmpty.hidden = shownNews !== 0;
+    rankEmpty.hidden = shownRank !== 0;
+
+    if(q){
+      searchHint.textContent = '关键词"' + searchInput.value.trim() + '"：匹配到 ' + shownNews + ' 条快讯、' + shownRank + ' 条榜单条目。';
+      searchHint.classList.add('found');
+    } else {
+      searchHint.textContent = '输入关键词即可过滤下方的热点资讯卡片与榜单条目。';
+      searchHint.classList.remove('found');
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){ showToast('已按关键词筛选热点资汛内容'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeCat = 'all';
+    Array.prototype.forEach.call(document.querySelectorAll('.filter-btn'), function(b){
+      b.classList.toggle('active', b.dataset.cat === 'all');
+      b.setAttribute('aria-selected', b.dataset.cat === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 领域标签筛选 */
+  Array.prototype.forEach.call(document.querySelectorAll('.filter-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      activeCat = btn.dataset.cat;
+      Array.prototype.forEach.call(document.querySelectorAll('.filter-btn'), function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var b = btn.querySelector('b');
+      var on = btn.classList.toggle('on');
+      b.textContent = on ? base + 1 : base;
+      showToast(on ? '已为这条热点资汛内容点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在速讯流中回看' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('分享链接已生成，可发送给同事或好友');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！热点资汛每日精华将发送至 ' + v + '。';
+    subEmail.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('reportModal');
+  var reportBtn = document.getElementById('reportBtn');
+  var reportCancel = document.getElementById('reportCancel');
+  var reportSubmit = document.getElementById('reportSubmit');
+  reportBtn.addEventListener('click', function(){ modal.classList.add('show'); reportSubmit.focus(); });
+  reportCancel.addEventListener('click', function(){ modal.classList.remove('show'); });
+  reportSubmit.addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('反馈已提交，感谢你对热点资汛的支持');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
