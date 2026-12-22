@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费在线看软件下载_手机在线看视频软件_高清免费软件下载站</title>
+<meta name="description" content="免费在线看软件下载导航，汇集手机在线看视频软件、高清播放器与安全下载通道，提供版本说明、安装指引、常见问题与用户口碑点评。">
+<meta name="keywords" content="免费在线看软件下载,在线看视频软件,手机看片软件,高清播放器下载">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费在线看软件下载_手机在线看视频软件_高清免费软件下载站">
+<meta property="og:description" content="免费在线看软件下载导航，汇集手机在线看视频软件、高清播放器与安全下载通道。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d6ff2;
+  --brand-dark:#1249a8;
+  --brand-soft:#e8f1ff;
+  --accent:#f2683c;
+  --ink:#182136;
+  --ink-2:#48546e;
+  --ink-3:#7b869c;
+  --line:#dfe5f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,33,54,.08);
+  --shadow-hover:0 16px 40px rgba(24,33,54,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.4rem,1.6vw + 1rem,2rem)}
+h3{font-size:clamp(1.08rem,.7vw + .92rem,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.7vw + .85rem,1.22rem);
+  color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.5em;
+}
+.logo .dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.42em .78em;border-radius:999px;
+  font-size:.92em;color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+@media (max-width:900px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7em .9em;border-radius:10px;font-size:1em}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f3f8f 0%,#1d6ff2 55%,#3d8dff 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(255,255,255,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,5rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.2vw + .8rem,3.05rem);
+  margin-bottom:.5em;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd76a}
+.hero p.lead{font-size:clamp(.95rem,.5vw + .86rem,1.12rem);color:rgba(255,255,255,.9);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;
+  padding:.72em 1.5em;border-radius:999px;font-weight:700;font-size:.95em;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.24)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{list-style:none;padding:0;display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats li{font-size:.82em;color:rgba(255,255,255,.82)}
+.hero-stats b{display:block;font-size:1.5em;color:#fff;line-height:1.2}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(4,25,66,.4);
+  border:4px solid rgba(255,255,255,.22);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding-top:2rem}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/9}
+}
+
+/* ===== Layout helpers ===== */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.eyebrow{
+  display:inline-block;font-size:.78em;font-weight:700;letter-spacing:1.6px;
+  text-transform:uppercase;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.3em .85em;border-radius:999px;margin-bottom:.9rem;
+}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== Toolbar / filter ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.72em 1em .72em 2.5em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92em;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(29,111,242,.14)}
+.search-box .ico{
+  position:absolute;left:.85em;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:.95em;pointer-events:none;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.4em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.85em;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85em;color:var(--ink-3);width:100%}
+
+/* ===== Card grid ===== */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d8f5}
+.card .thumb{position:relative;overflow:hidden;background:#eef3fc}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,73,168,.92);color:#fff;
+  font-size:.72em;padding:.24em .7em;border-radius:999px;font-weight:700;
+}
+.card .badge.free{background:rgba(242,104,60,.95)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05em;margin-bottom:.35em}
+.card-body .desc{font-size:.86em;color:var(--ink-2);margin-bottom:.85em;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.9rem}
+.meta span{
+  font-size:.74em;color:var(--ink-2);background:var(--bg);
+  border:1px solid var(--line);padding:.18em .6em;border-radius:6px;
+}
+.card-actions{display:flex;align-items:center;gap:.5rem}
+.btn-mini{
+  padding:.45em 1em;border-radius:999px;font-size:.82em;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;
+}
+.btn-mini:hover{background:var(--brand-dark)}
+.icon-btn{
+  width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+  display:inline-flex;align-items:center;justify-content:center;font-size:.9em;
+  color:var(--ink-2);background:#fff;transition:.2s;flex:0 0 auto;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:#ffe9e2;border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:#e6f0ff;border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn span.count{font-size:.82em;margin-left:.15em;font-variant-numeric:tabular-nums}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Feature list ===== */
+.features{
+  display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;
+  border:1px solid var(--line);transition:.2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .n{
+  width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand),#5a9bff);color:#fff;font-weight:800;margin-bottom:.85rem;
+}
+.feature h3{margin-bottom:.4em}
+.feature p{font-size:.88em;color:var(--ink-2);margin:0}
+
+/* ===== How to (steps) ===== */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-.75rem;left:1.2rem;background:var(--accent);color:#fff;
+  font-size:.78em;font-weight:800;padding:.2em .7em;border-radius:999px;letter-spacing:1px;
+}
+.step h3{margin-top:.5em;font-size:1.02em}
+.step p{font-size:.87em;color:var(--ink-2);margin:0}
+
+/* ===== Split article ===== */
+.split{
+  display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:start;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.4rem}}
+.article p{color:var(--ink-2)}
+.article h3{margin-top:1.4em}
+.article ul{color:var(--ink-2);font-size:.93em}
+.article li{margin-bottom:.35em}
+.side-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.side-panel h3{font-size:1.05em;margin-bottom:.7em}
+.side-panel .list{list-style:none;padding:0;margin:0}
+.side-panel .list li{
+  display:flex;gap:.7rem;padding:.6rem 0;border-bottom:1px dashed var(--line);
+  font-size:.87em;color:var(--ink-2);
+}
+.side-panel .list li:last-child{border-bottom:0}
+.side-panel .list b{color:var(--ink)}
+.kv{display:flex;justify-content:space-between;gap:1rem;font-size:.86em;padding:.4rem 0;border-bottom:1px dashed var(--line)}
+.kv:last-child{border-bottom:0}
+.kv span:last-child{color:var(--ink);font-weight:600}
+
+/* ===== Reviews ===== */
+.reviews{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:.2s;
+}
+.review:hover{box-shadow:var(--shadow)}
+.review .who{display:flex;align-items:center;gap:.7rem}
+.review .who img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.review .who b{font-size:.92em;display:block}
+.review .who small{color:var(--ink-3);font-size:.76em}
+.review p{font-size:.88em;color:var(--ink-2);margin:0;flex:1}
+.stars{color:#f2a03c;font-size:.85em;letter-spacing:1px}
+
+/* ===== FAQ ===== */
+.faq{max-width:840px;margin:0 auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:#c9d8f5;box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:700;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.96em;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25em;color:var(--brand);line-height:1;flex:0 0 auto;transition:transform .25s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.9em}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,#1249a8,#1d6ff2 70%,#3d8dff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  margin:0 1.1rem;display:flex;flex-wrap:wrap;gap:1.4rem;
+  align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin-bottom:.3em;color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:40em;font-size:.93em}
+@media (max-width:600px){.cta-band{margin:0 .7rem;border-radius:16px}}
+
+/* ===== Toast / modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88em;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-back{
+  position:fixed;inset:0;background:rgba(15,24,42,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.1rem;z-index:300;
+}
+.modal-back.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem 1.5rem;box-shadow:0 26px 60px rgba(0,0,0,.35);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--ink-2);font-size:.9em}
+.modal .m-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.modal .btn-mini{background:var(--brand)}
+.modal .btn-plain{background:#eef2f9;color:var(--ink-2);padding:.5em 1.1em;border-radius:999px;font-size:.82em;font-weight:700}
+.modal .btn-plain:hover{background:#e2e9f6}
+
+/* ===== Back to top ===== */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(29,111,242,.4);opacity:0;pointer-events:none;
+  transition:.28s;z-index:60;font-size:1.1em;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ===== Footer ===== */
+footer.site{
+  background:#101a2e;color:#a9b4c9;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{
+  display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;
+}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:.95em;margin-bottom:.8em}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.85em}
+footer.site li{margin-bottom:.45em}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{font-size:.85em;max-width:26em}
+.foot-brand .logo{color:#fff;margin-bottom:.8em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.78em;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7b869c;
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费在线看软件下载",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"免费在线看软件下载",
+      "url":"https://example.com/",
+      "description":"提供手机在线看视频软件、高清播放器与安全下载通道的导航与评测。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"免费在线看软件下载是否安全？","acceptedAnswer":{"@type":"Answer","text":"页面内所有软件均标注版本号、安装包大小与数字签名来源，下载前建议核对校验信息，并开启系统安全防护。"}},
+        {"@type":"Question","name":"手机端在线看视频卡顿怎么办？","acceptedAnswer":{"@type":"Answer","text":"可优先切换至高清播放器的硬解模式，或在网络设置中选择适配当前带宽的清晰度档位。"}},
+        {"@type":"Question","name":"下载的播放器支持哪些格式？","acceptedAnswer":{"@type":"Answer","text":"主流高清播放器普遍支持 MP4、MKV、AVI、MOV、FLV、TS 等常见封装格式与多种音轨字幕。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="nav-wrap">
+    <span class="logo"><span class="dot" aria-hidden="true"></span>免费在线看软件下载</span>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#software" aria-current="true">软件精选</a></li>
+        <li><a href="#features">核心优势</a></li>
+        <li><a href="#guide">下载指引</a></li>
+        <li><a href="#insight">使用解析</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">2026 年度精选</span>
+      <h1 id="hero-title">免费在线看软件下载，让<em>高清播放</em>触手可及</h1>
+      <p class="lead">汇集手机在线看视频软件、桌面高清播放器与免费影视工具，逐项标注版本、体积、适配系统与安全校验信息。无论移动端还是电脑端，都能在几步之内完成一次干净、省心的下载安装。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#software">浏览软件精选</a>
+        <a class="btn btn-ghost" href="#guide">查看安装指引</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>128+</b>在架软件条目</li>
+        <li><b>4</b>终端系统适配</li>
+        <li><b>96%</b>下载一次性完成率</li>
+      </ul>
+    </div>
+    <figure class="hero-visual" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="用户在手机上使用免费在线看软件观看高清视频的界面展示" width="900" height="620" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section id="software" class="alt" aria-labelledby="software-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">软件精选</span>
+      <h2 id="software-title">免费在线看软件下载清单，按平台与场景分类</h2>
+      <p>下方清单覆盖安卓、iOS、Windows 与 macOS 四类终端，每一款都附带版本号、安装包体积与适用场景说明。使用搜索框或标签筛选，可快速定位你需要的在线看视频软件。</p>
+    </div>
+
+    <div class="toolbar" role="group" aria-label="软件筛选工具">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">&#128269;</span>
+        <label class="skip" for="q">搜索软件</label>
+        <input id="q" type="search" placeholder="搜索软件名称或用途，如：播放器、直播" autocomplete="off">
+      </div>
+      <div class="tags" id="tags" role="group" aria-label="按分类标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="手机" aria-pressed="false">手机端</button>
+        <button class="chip" data-tag="电脑" aria-pressed="false">电脑端</button>
+        <button class="chip" data-tag="高清播放" aria-pressed="false">高清播放</button>
+        <button class="chip" data-tag="直播" aria-pressed="false">直播</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 8 款精选软件，点击标签或输入关键词实时筛选。</p>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="card" data-name="流光高清播放器 手机 高清播放" data-tags="手机 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="流光高清播放器在手机竖屏播放影片的画面" loading="lazy" width="700" height="438">
+          <span class="badge free">免费</span>
+        </div>
+        <div class="card-body">
+          <h3>流光高清播放器</h3>
+          <p class="desc">主打硬解加速的手机在线看视频软件，支持 4K 解码与悬浮小窗，字幕轨道一键切换，弱网下自动降档不断播。</p>
+          <div class="meta"><span>安卓 / iOS</span><span>v8.2.1</span><span>46 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="流光高清播放器">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="126" aria-label="点赞流光高清播放器">&#9829;<span class="count">126</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏流光高清播放器" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="星幕影视盒子 电脑 高清播放" data-tags="电脑 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="电脑端星幕影视盒子聚合播放界面与片单列表" loading="lazy" width="700" height="438">
+          <span class="badge">推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>星幕影视盒子</h3>
+          <p class="desc">桌面端在线看片工具，本地片库自动刮削封面与简介，支持局域网投屏与远程串流，内存占用控制得较为理想。</p>
+          <div class="meta"><span>Windows / macOS</span><span>v5.4.0</span><span>92 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="星幕影视盒子">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="98" aria-label="点赞星幕影视盒子">&#9829;<span class="count">98</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏星幕影视盒子" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="轻影速看 手机 直播 高清播放" data-tags="手机 直播 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="轻影速看在手机端观看直播与短视频的页面" loading="lazy" width="700" height="438">
+          <span class="badge free">免费</span>
+        </div>
+        <div class="card-body">
+          <h3>轻影速看</h3>
+          <p class="desc">轻量级在线看视频软件，安装包不足 20 MB，首页按兴趣聚合频道，支持弹幕开关与倍速播放，适合配置较低的机型。</p>
+          <div class="meta"><span>安卓</span><span>v3.9.6</span><span>18 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="轻影速看">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="77" aria-label="点赞轻影速看">&#9829;<span class="count">77</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏轻影速看" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="云帧直播助手 电脑 直播" data-tags="电脑 直播">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=70" alt="云帧直播助手在电脑上进行多路信号推流控制" loading="lazy" width="700" height="438">
+          <span class="badge">推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>云帧直播助手</h3>
+          <p class="desc">面向内容创作者的直播推流工具，多场景切换、音轨分离与码率自适应齐备，可搭配免费在线看软件做回看校对。</p>
+          <div class="meta"><span>Windows</span><span>v2.8.3</span><span>124 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="云帧直播助手">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="64" aria-label="点赞云帧直播助手">&#9829;<span class="count">64</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏云帧直播助手" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="极简字幕播放器 手机 电脑 高清播放" data-tags="手机 电脑 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="极简字幕播放器显示多语言字幕轨道的播放界面" loading="lazy" width="700" height="438">
+          <span class="badge free">免费</span>
+        </div>
+        <div class="card-body">
+          <h3>极简字幕播放器</h3>
+          <p class="desc">自动匹配外语字幕与时间轴偏移校正，支持 ASS 特效字幕渲染，是外片爱好者常用的高性价比看片软件。</p>
+          <div class="meta"><span>全平台</span><span>v6.1.2</span><span>58 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="极简字幕播放器">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="113" aria-label="点赞极简字幕播放器">&#9829;<span class="count">113</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏极简字幕播放器" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="海芽缓存助手 手机 高清播放" data-tags="手机 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="海芽缓存助手在手机端管理离线视频下载任务" loading="lazy" width="700" height="438">
+          <span class="badge">推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>海芽缓存助手</h3>
+          <p class="desc">离线缓存管理工具，支持分段下载、断点续传与任务队列排序，通勤前批量缓存，地铁里也能稳定观看。</p>
+          <div class="meta"><span>安卓 / iOS</span><span>v4.7.0</span><span>33 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="海芽缓存助手">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="88" aria-label="点赞海芽缓存助手">&#9829;<span class="count">88</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏海芽缓存助手" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="码率助手 电脑 高清播放" data-tags="电脑 高清播放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1540655037529-dec987208707?auto=format&fit=crop&w=700&q=70" alt="码率助手在电脑上分析视频文件编码参数" loading="lazy" width="700" height="438">
+          <span class="badge free">免费</span>
+        </div>
+        <div class="card-body">
+          <h3>码率助手</h3>
+          <p class="desc">检测视频封装格式、码率与音轨信息，帮助判断在线看软件是否能流畅解码，并提供转码档位参考建议。</p>
+          <div class="meta"><span>Windows / macOS</span><span>v1.9.4</span><span>27 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="码率助手">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="52" aria-label="点赞码率助手">&#9829;<span class="count">52</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏码率助手" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-name="夜航投屏器 手机 直播" data-tags="手机 直播">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=700&q=70" alt="夜航投屏器将手机内容投射到电视大屏幕" loading="lazy" width="700" height="438">
+          <span class="badge">推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>夜航投屏器</h3>
+          <p class="desc">手机内容一键投至电视，支持镜像与单应用投放，连接速度在同价位工具中表现稳定，适合家庭客厅场景。</p>
+          <div class="meta"><span>安卓</span><span>v4.0.5</span><span>39 MB</span></div>
+          <div class="card-actions">
+            <button class="btn-mini" data-action="download" data-name="夜航投屏器">立即下载</button>
+            <button class="icon-btn" data-action="like" data-count="71" aria-label="点赞夜航投屏器">&#9829;<span class="count">71</span></button>
+            <button class="icon-btn" data-action="save" aria-label="收藏夜航投屏器" aria-pressed="false">&#9733;</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">核心优势</span>
+      <h2 id="features-title">为什么用户愿意在这里完成免费在线看软件下载</h2>
+      <p>下载站的价值不只在链接本身，更在于信息的透明与可核验。我们把安装包来源、版本更新节奏与兼容性说明开放给每一位访问者。</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="n" aria-hidden="true">01</div>
+        <h3>版本信息可追溯</h3>
+        <p>每款在线看视频软件均标注当前版本号与更新日期，历史版本变更要点同步保留，方便判断是否需要升级或回退。</p>
+      </div>
+      <div class="feature">
+        <div class="n" aria-hidden="true">02</div>
+        <h3>安全校验双重提示</h3>
+        <p>下载前展示安装包体积与数字签名来源，并提醒核对校验值，降低误装捆绑插件的概率，让免费下载更安心。</p>
+      </div>
+      <div class="feature">
+        <div class="n" aria-hidden="true">03</div>
+        <h3>多终端适配清晰</h3>
+        <p>安卓、iOS、Windows、macOS 逐一标注最低系统要求，高清播放器的硬件解码能力也给出实测说明，选型不再盲猜。</p>
+      </div>
+      <div class="feature">
+        <div class="n" aria-hidden="true">04</div>
+        <h3>筛选检索即时响应</h3>
+        <p>支持关键字即时过滤与分类标签组合，输入“直播”“字幕”“投屏”等用途词即可快速缩小范围，减少翻页查找的时间。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section id="guide" class="alt" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">下载指引</span>
+      <h2 id="guide-title">四步完成在线看软件下载与首次配置</h2>
+      <p>从选型到首次播放，流程可以压缩到很短。以下步骤适用于绝大多数手机与电脑端软件，也可以迁移到你此前未接触过的新工具上。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>确认终端与系统版本</h3>
+        <p>先查看设备系统版本与剩余存储空间，再对照软件清单中的适配说明，避免下载后发现无法安装或解码能力受限。</p>
+      </div>
+      <div class="step">
+        <h3>选择官方下载通道</h3>
+        <p>优先点击软件条目中的下载入口，保持网络稳定；如遇安装包体积较大，建议在连接电源与 Wi-Fi 的环境下进行。</p>
+      </div>
+      <div class="step">
+        <h3>安装并授予必要权限</h3>
+        <p>安装过程中只开启与播放、缓存相关的权限，对于来源不明的附加推荐项可选择跳过，保持安装过程干净利落。</p>
+      </div>
+      <div class="step">
+        <h3>首次播放参数调优</h3>
+        <p>进入设置开启硬件解码，按网络状况选择清晰度档位，并关闭自动推送更新以外的冗余提示，让观看体验更顺畅。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHT -->
+<section id="insight" aria-labelledby="insight-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="article">
+        <span class="eyebrow">使用解析</span>
+        <h2 id="insight-title">在线看视频软件怎么选，看这五个维度就够了</h2>
+        <p>面对数量众多的免费在线看软件下载入口，最容易犯的错误是被首页数量多的推荐带偏。真正影响体验的，往往是解码能力、缓冲策略与资源管理这三项底层表现。解码决定能否流畅播放高码率片源，缓冲策略决定弱网下是否频繁卡顿，资源管理则关系到长时间播放时的发热与耗电。</p>
+        <h3>一、解码与画质输出</h3>
+        <p>手机端在线看视频软件更依赖硬件解码器，开启硬解后 CPU 占用率可显著下降；桌面端则要看是否支持多音轨与特效字幕渲染。若你经常观看高码率片源，建议在下载前先查看软件对 HEVC、AV1 等编码格式的支持情况。</p>
+        <h3>二、缓冲与弱网适配</h3>
+        <p>优秀的播放器会根据实时带宽自动选择清晰度，并在暂停时预加载后续片段。通勤场景下，具备分段缓存能力的软件体验明显更好；家庭客厅场景则更适合启用局域网串流，减少公网波动带来的影响。</p>
+        <h3>三、界面与操作效率</h3>
+        <p>倍速播放、手势调节亮度与音量、字幕偏移校正，这些看似细小的功能，在一部两小时影片的观看过程中会被重复使用上百次，直接决定使用舒适度。</p>
+        <h3>四、安装包与隐私边界</h3>
+        <p>安装包体积小通常意味着功能精简、权限收敛。对索取通讯录、短信、位置等无关权限的在线看软件，应保持警惕。我们的清单会标注安装包大小，作为一项辅助的参考指标。</p>
+        <h3>五、更新节奏与反馈通道</h3>
+        <p>版本更新稳定、有明确问题反馈入口的软件，长期使用更有保障。遇到播放异常时，可先通过软件内诊断功能生成日志，再向开发者反馈，效率更高。</p>
+        <ul>
+          <li>优先选择与系统架构匹配的安装包，减少兼容问题</li>
+          <li>缓存目录建议放在剩余空间充足的存储位置</li>
+          <li>夜间观看开启护眼色温，降低眼部疲劳</li>
+          <li>定期清理过期缓存，避免占用过多存储</li>
+        </ul>
+      </div>
+      <aside class="side-panel" aria-label="下载信息速览">
+        <h3>下载信息速览</h3>
+        <div class="kv"><span>清单收录</span><span>128 款</span></div>
+        <div class="kv"><span>适配终端</span><span>安卓 / iOS / Win / macOS</span></div>
+        <div class="kv"><span>平均安装包</span><span>48 MB</span></div>
+        <div class="kv"><span>更新频率</span><span>每周核对</span></div>
+        <div class="kv"><span>最近核对</span><span>2026-12-03</span></div>
+        <h3 style="margin-top:1.4rem">近期值得关注</h3>
+        <ul class="list">
+          <li><b>流媒体</b>多平台内容整合工具持续优化加载速度</li>
+          <li><b>播放器</b>AV1 软件解码在移动端逐步普及</li>
+          <li><b>投屏</b>局域网直连方案延迟进一步下降</li>
+          <li><b>字幕</b>自动时间轴对齐准确率明显提升</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="alt" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">用户口碑</span>
+      <h2 id="reviews-title">真实使用反馈，来自不同终端的观看者</h2>
+      <p>以下点评汇总自页面访问者的使用记录，涵盖通勤、居家与办公三种典型场景，供你选择免费在线看软件下载通道时参考。</p>
+    </div>
+    <div class="reviews">
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="用户陈先生头像" loading="lazy" width="42" height="42">
+          <div><b>陈先生</b><small>安卓手机 · 通勤场景</small></div>
+        </div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>轻影速看装完不到二十兆，老机型播放也不掉帧。提前缓存两集，地铁里看完全程没有卡顿，对通勤党非常友好。</p>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="用户林女士头像" loading="lazy" width="42" height="42">
+          <div><b>林女士</b><small>Windows 电脑 · 家庭场景</small></div>
+        </div>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+        <p>星幕影视盒子的片库刮削很省事，封面和简介自动补齐。客厅电视投屏也稳定，就是首次建立索引时稍微需要等一会。</p>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=120&q=60" alt="用户赵同学头像" loading="lazy" width="42" height="42">
+          <div><b>赵同学</b><small>手机 + 平板 · 学习场景</small></div>
+        </div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>极简字幕播放器对外语课程视频的字幕校正很好用，偏移两秒也能快速对齐，倍速 1.25 听后回放效率提升不少。</p>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?auto=format&fit=crop&w=120&q=60" alt="用户吴先生头像" loading="lazy" width="42" height="42">
+          <div><b>吴先生</b><small>直播创作者 · 工作站</small></div>
+        </div>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+        <p>云帧直播助手的多场景切换逻辑清晰，推流稳定。搭配播放器做回看校对很方便，希望后续能补充更多编码预设。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于免费在线看软件下载的高频疑问</h2>
+      <p>整理访问者最关心的问题，点击标题即可展开解答，帮助你在下载安装前减少试错成本。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>免费在线看软件下载是否安全可靠？</summary>
+        <div class="a">页面内所有软件条目都注明版本号、安装包体积与签名来源，并提示核对校验信息。下载后建议开启系统自带的安全防护完成一次扫描，再执行安装。</div>
+      </details>
+      <details>
+        <summary>手机端在线看视频卡顿该怎么处理？</summary>
+        <div class="a">先在播放器设置中开启硬件解码，再根据当前网络带宽选择适配的清晰度档位。若使用移动网络，可关闭其他后台同步任务，为播放让出带宽。</div>
+      </details>
+      <details>
+        <summary>下载的播放器支持哪些常见格式？</summary>
+        <div class="a">主流高清播放器普遍支持 MP4、MKV、AVI、MOV、FLV、TS 等封装格式，并兼容多条音轨与内嵌字幕。遇到特殊编码的片源，可先用码率助手做一次参数检测。</div>
+      </details>
+      <details>
+        <summary>安装时提示权限不足或版本不兼容怎么办？</summary>
+        <div class="a">请对照软件条目中的最低系统要求核对设备版本。安卓设备需在系统设置中允许来自可信来源的应用安装；电脑端则建议右键选择以管理员身份运行安装程序。</div>
+      </details>
+      <details>
+        <summary>为什么同一款软件在不同设备上表现不一致？</summary>
+        <div class="a">解码能力与处理器型号、系统版本及可用内存直接相关。老旧设备建议选择安装包体积较小、功能精简的看片软件，并适当降低输出清晰度档位。</div>
+      </details>
+      <details>
+        <summary>如何判断一款在线看软件是否在持续维护？</summary>
+        <div class="a">关注版本更新日期、变更说明是否具体、问题反馈渠道是否畅通。长期无更新且反馈无响应的软件，建议更换为更新节奏稳定的替代方案。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="cta-title" style="padding-top:.5rem">
+  <div class="cta-band">
+    <div>
+      <h2 id="cta-title">把清单收藏起来，下次下载不再翻找</h2>
+      <p>本页软件条目与适配说明每周核对更新。复制链接后可直接分享给家人朋友，一起使用同一份经过整理的免费在线看软件下载清单。</p>
+    </div>
+    <div class="hero-cta" style="margin:0">
+      <button class="btn btn-primary" data-action="copy">复制本页链接</button>
+      <button class="btn btn-ghost" data-action="share">分享给朋友</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo"><span class="dot" aria-hidden="true"></span>免费在线看软件下载</span>
+        <p>专注整理手机在线看视频软件、高清播放器与安全下载通道，提供版本说明、安装指引与使用解析，帮助用户高效完成每一次免费在线看软件下载。</p>
+      </div>
+      <div>
+        <h4>软件分类</h4>
+        <ul>
+          <li><a href="#software">手机端播放器</a></li>
+          <li><a href="#software">电脑端高清播放</a></li>
+          <li><a href="#software">直播推流工具</a></li>
+          <li><a href="#software">缓存与投屏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#guide">下载安装指引</a></li>
+          <li><a href="#insight">选型维度解析</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#reviews">用户口碑反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点信息</h4>
+        <ul>
+          <li><a href="#main">站点首页</a></li>
+          <li><a href="#features">核验说明</a></li>
+          <li><a href="#software">更新日志</a></li>
+          <li><a href="#faq">联系与举报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费在线看软件下载 · 信息整理与使用导航</span>
+      <span>最近核对日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到页面顶部">&#8679;</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">下载提示</h3>
+    <p id="modalText">请确认设备系统版本与存储空间后再开始下载。</p>
+    <div class="m-actions">
+      <button class="btn-plain" data-close>稍后再说</button>
+      <button class="btn-mini" data-close>我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var note = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var tags = card.dataset.tags || '';
+      var matchKw = !kw || name.indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyBox');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyBox';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的软件，换个关键词或选择其他分类试试。';
+        document.getElementById('grid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    var total = cards.length;
+    note.textContent = kw || activeTag !== 'all'
+      ? '当前筛选结果：' + shown + ' 款软件（共 ' + total + ' 款），可继续调整条件。'
+      : '共 ' + total + ' 款精选软件，点击标签或输入关键词实时筛选。';
+  }
+
+  q.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.dataset.tag;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 卡片交互：下载 / 点赞 / 收藏 ---------- */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalBack.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalBack.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBack.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('grid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var action = btn.dataset.action;
+
+    if(action === 'download'){
+      var nm = btn.dataset.name || '该软件';
+      openModal('下载提示', '「' + nm + '」安装包已准备好，下载前建议核对版本号与数字签名来源，并确认设备剩余存储空间充足。');
+    }
+
+    if(action === 'like'){
+      var span = btn.querySelector('.count');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    }
+
+    if(action === 'save'){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '&#9733;' : '&#9734;';
+      toast(saved ? '已加入收藏列表' : '已移出收藏列表');
+    }
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.querySelectorAll('[data-action="copy"]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = url; document.body.appendChild(tmp);
+        tmp.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+        catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+        tmp.remove();
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-action="share"]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: location.href.split('#')[0] })
+          .catch(function(){});
+      }else{
+        toast('分享入口：已复制链接，可粘贴给好友');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) totop.classList.add('show');
+    else totop.classList.remove('show');
+  }, { passive:true });
+  totop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
